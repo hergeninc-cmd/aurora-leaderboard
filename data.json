@@ -1,35 +1,35 @@
 {
- "synced": "Dec 10, 23:59 UTC",
+ "synced": "Dec 11, 14:52 UTC",
  "writers": [
   {
    "name": "Adam",
    "photo": "adam.jpg",
    "winners": 1,
    "live": 8,
-   "roas": 0.18,
+   "roas": 0.27,
    "hook": 0.0,
-   "share": 0.388,
-   "delta": "0"
-  },
-  {
-   "name": "Dawid",
-   "photo": "dawid.jpg",
-   "winners": 2,
-   "live": 6,
-   "roas": 0.74,
-   "hook": 0.0,
-   "share": 0.345,
-   "delta": "0"
+   "share": 0.433,
+   "delta": "+4"
   },
   {
    "name": "Lan",
    "photo": "lan.jpg",
    "winners": 1,
    "live": 17,
-   "roas": 0.61,
+   "roas": 0.69,
    "hook": 0.0,
-   "share": 0.267,
-   "delta": "0"
+   "share": 0.284,
+   "delta": "+2"
+  },
+  {
+   "name": "Dawid",
+   "photo": "dawid.jpg",
+   "winners": 1,
+   "live": 5,
+   "roas": 0.7,
+   "hook": 0.0,
+   "share": 0.282,
+   "delta": "-6"
   }
  ],
  "editors": [],
