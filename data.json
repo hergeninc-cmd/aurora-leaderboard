@@ -1,5 +1,5 @@
 {
- "synced": "Dec 17, 07:05 UTC",
+ "synced": "Dec 17, 14:12 UTC",
  "writers": [
   {
    "name": "Adam",
@@ -9,7 +9,7 @@
    "roas": 0.21,
    "hook": 0.0,
    "share": 0.403,
-   "delta": "+12"
+   "delta": "0"
   },
   {
    "name": "Dawid",
@@ -19,7 +19,7 @@
    "roas": 0.69,
    "hook": 0.0,
    "share": 0.361,
-   "delta": "+20"
+   "delta": "0"
   },
   {
    "name": "Lan",
@@ -29,7 +29,7 @@
    "roas": 0.59,
    "hook": 0.0,
    "share": 0.236,
-   "delta": "-32"
+   "delta": "0"
   }
  ],
  "editors": [],
